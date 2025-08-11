@@ -1,0 +1,340 @@
+[
+    {
+        "model": "QuizQuestions",
+        "pk": 1,
+        "fields": {
+            "question": "<div>List four factors that would determine the stage at which a crop is harvested.</div>",
+            "opt_1": "<div>The crop should be harvested when market prices are lowest to reduce storage needs.</div>",
+            "opt_2": "<div>When the crop has reached physiological maturity, indicated by changes in color, texture, or moisture content.</div>",
+            "opt_3": "<div>Immediately after planting to ensure freshness.</div>",
+            "opt_4": "<div>When neighboring farmers start harvesting, regardless of crop readiness.</div>",
+            "opt_5": "<div>When the leaves are fully green and not yet mature.</div>",
+            "correct_opt": 2
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 2,
+        "fields": {
+            "question": "<div>State two ways in which crop rotation controls weeds.</div>",
+            "opt_1": "<div>By maintaining the same crop to keep weed species predictable.</div>",
+            "opt_2": "<div>By introducing different crops that interrupt weed life cycles and reduce their spread.</div>",
+            "opt_3": "<div>By removing all crops for several years to starve weeds.</div>",
+            "opt_4": "<div>By flooding the fields every season to drown weeds.</div>",
+            "opt_5": "<div>By planting weeds intentionally to confuse pests.</div>",
+            "correct_opt": 2
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 3,
+        "fields": {
+            "question": "<div>Give two factors which characterize small scale farming.</div>",
+            "opt_1": "<div>Farms usually cover small land areas, often under five hectares.</div>",
+            "opt_2": "<div>Farmers rely entirely on imported machinery and advanced robotics.</div>",
+            "opt_3": "<div>Production is mainly for subsistence with limited surplus for sale.</div>",
+            "opt_4": "<div>Crops are always grown indoors in climate-controlled greenhouses.</div>",
+            "opt_5": "<div>Large commercial companies manage all operations.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 4,
+        "fields": {
+            "question": "<div>Give two examples for each of the following categories of water pipes. (a) Metal pipes</div>",
+            "opt_1": "<div>Copper pipes and galvanized iron pipes.</div>",
+            "opt_2": "<div>Plastic hoses and drip irrigation tubes.</div>",
+            "opt_3": "<div>Lead pipes and wooden channels.</div>",
+            "opt_4": "<div>Glass pipes and bamboo channels.</div>",
+            "opt_5": "<div>Rubber hoses and vinyl tubes.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 5,
+        "fields": {
+            "question": "<div>Give two examples for each of the following categories of water pipes. (b) Hose pipes</div>",
+            "opt_1": "<div>Rubber hoses and plastic hoses.</div>",
+            "opt_2": "<div>Copper pipes and steel pipes.</div>",
+            "opt_3": "<div>Lead hoses and clay hoses.</div>",
+            "opt_4": "<div>Metallic conduits and bamboo pipes.</div>",
+            "opt_5": "<div>Concrete pipes and earthenware pipes.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 6,
+        "fields": {
+            "question": "<div>State the information included in a sales receipt when a farmer is selling eggs.</div>",
+            "opt_1": "<div>Date of sale, buyer's name, quantity of eggs, price per unit, and total amount.</div>",
+            "opt_2": "<div>The farmer’s favorite recipes and storage tips.</div>",
+            "opt_3": "<div>Only the total price, without any other details.</div>",
+            "opt_4": "<div>The weather conditions on the day of sale.</div>",
+            "opt_5": "<div>A list of unrelated farm tools.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 7,
+        "fields": {
+            "question": "<div>State four characteristics of a good vegetable seedling.</div>",
+            "opt_1": "<div>Healthy green leaves, free from pests and diseases, sturdy stem, and well-developed roots.</div>",
+            "opt_2": "<div>Yellowing leaves with weak stems.</div>",
+            "opt_3": "<div>Roots that are rotten or waterlogged.</div>",
+            "opt_4": "<div>Leaves with spots and holes.</div>",
+            "opt_5": "<div>Seedlings with visible wilting.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 8,
+        "fields": {
+            "question": "<div>Name three forms of horticulture practiced in Kenya.</div>",
+            "opt_1": "<div>Floriculture, olericulture, and pomology.</div>",
+            "opt_2": "<div>Aquaculture, apiculture, and sericulture.</div>",
+            "opt_3": "<div>Forestry, mining, and oil drilling.</div>",
+            "opt_4": "<div>Dairy farming, poultry farming, and pig rearing.</div>",
+            "opt_5": "<div>Weaving, pottery, and carpentry.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 9,
+        "fields": {
+            "question": "<div>State two mechanical methods of separating soil particles according to size, during soil analysis.</div>",
+            "opt_1": "<div>Sieving and sedimentation.</div>",
+            "opt_2": "<div>Freezing and thawing.</div>",
+            "opt_3": "<div>Boiling and evaporation.</div>",
+            "opt_4": "<div>Crushing and burning.</div>",
+            "opt_5": "<div>Electrolysis and magnetism.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 10,
+        "fields": {
+            "question": "<div>List four disadvantages of mono cropping in crop production.</div>",
+            "opt_1": "<div>Leads to pest build-up, soil nutrient depletion, reduced biodiversity, and higher disease incidence.</div>",
+            "opt_2": "<div>Increases biodiversity and soil fertility.</div>",
+            "opt_3": "<div>Eliminates all pests naturally.</div>",
+            "opt_4": "<div>Ensures year-round income without risk.</div>",
+            "opt_5": "<div>Reduces the need for fertilizers.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 11,
+        "fields": {
+            "question": "<div>State two reasons for practicing agro forestry on a (a) river-bank</div>",
+            "opt_1": "<div>To prevent soil erosion and protect water sources.</div>",
+            "opt_2": "<div>To create a swimming area.</div>",
+            "opt_3": "<div>To block access to the river completely.</div>",
+            "opt_4": "<div>To grow only ornamental flowers.</div>",
+            "opt_5": "<div>To raise fish directly in the trees.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 12,
+        "fields": {
+            "question": "<div>State two reasons for practicing agro forestry on a (b) steep slope</div>",
+            "opt_1": "<div>To control soil erosion and improve soil fertility.</div>",
+            "opt_2": "<div>To make the slope steeper.</div>",
+            "opt_3": "<div>To remove all vegetation.</div>",
+            "opt_4": "<div>To prepare land for mining.</div>",
+            "opt_5": "<div>To create bare rocky surfaces.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 13,
+        "fields": {
+            "question": "<div>Give three reasons for growing crops under optimum temperature conditions.</div>",
+            "opt_1": "<div>To ensure maximum growth, improve yield quality, and reduce stress-related diseases.</div>",
+            "opt_2": "<div>To make crops freeze for storage.</div>",
+            "opt_3": "<div>To encourage weeds to grow faster.</div>",
+            "opt_4": "<div>To promote pest infestations.</div>",
+            "opt_5": "<div>To ensure crops mature in half the normal time regardless of quality.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 14,
+        "fields": {
+            "question": "<div>State four reasons for treating water for use on a farm.</div>",
+            "opt_1": "<div>To remove harmful pathogens, prevent clogging of irrigation systems, improve crop health, and ensure safe livestock consumption.</div>",
+            "opt_2": "<div>To make water taste sweet for farm workers.</div>",
+            "opt_3": "<div>To give water a colored appearance.</div>",
+            "opt_4": "<div>To reduce evaporation in tanks.</div>",
+            "opt_5": "<div>To freeze water before use.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 15,
+        "fields": {
+            "question": "<div>Outline two ways of controlling damping off disease on vegetable seedlings in a nursery.</div>",
+            "opt_1": "<div>Use sterilized soil and avoid overwatering.</div>",
+            "opt_2": "<div>Plant seedlings extremely close together.</div>",
+            "opt_3": "<div>Flood the nursery daily.</div>",
+            "opt_4": "<div>Add sugar water to seedlings.</div>",
+            "opt_5": "<div>Grow seedlings in complete darkness.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 16,
+        "fields": {
+            "question": "<div>State four factors that affect the quality of farm-yard manure.</div>",
+            "opt_1": "<div>Animal diet, storage conditions, moisture content, and decomposition time.</div>",
+            "opt_2": "<div>Type of tractor used, size of storage shed, color of manure, and presence of earthworms.</div>",
+            "opt_3": "<div>Weather forecast, fertilizer prices, moon phase, and type of bags used.</div>",
+            "opt_4": "<div>Weight of the animals, color of their fur, and shape of hooves.</div>",
+            "opt_5": "<div>Farmhouse size and paint color.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 17,
+        "fields": {
+            "question": "<div>Distinguish between grading and standardization in agricultural marketing.</div>",
+            "opt_1": "<div>Grading is sorting produce by quality or size, while standardization sets the specifications for such grades.</div>",
+            "opt_2": "<div>Grading is setting rules for quality, while standardization is the act of sorting produce.</div>",
+            "opt_3": "<div>Both mean exactly the same and can be used interchangeably.</div>",
+            "opt_4": "<div>Grading involves marketing, while standardization involves cooking produce.</div>",
+            "opt_5": "<div>Grading is selling produce, while standardization is pricing it.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 18,
+        "fields": {
+            "question": "<div>Give four disadvantages of broadcasting as a method of planting.</div>",
+            "opt_1": "<div>Uneven seed distribution, high seed wastage, difficulty in weeding, and irregular crop growth.</div>",
+            "opt_2": "<div>Ensures perfect row planting every time.</div>",
+            "opt_3": "<div>Reduces labor costs and maximizes yield.</div>",
+            "opt_4": "<div>Improves precision in fertilizer application.</div>",
+            "opt_5": "<div>Guarantees uniform maturity.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 19,
+        "fields": {
+            "question": "<div>State three practices which encourage soil erosion.</div>",
+            "opt_1": "<div>Overgrazing, deforestation, and over-cultivation.</div>",
+            "opt_2": "<div>Contour farming, terracing, and mulching.</div>",
+            "opt_3": "<div>Growing cover crops, reducing tillage, and crop rotation.</div>",
+            "opt_4": "<div>Applying manure regularly and planting trees.</div>",
+            "opt_5": "<div>Installing grass strips and windbreaks.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 20,
+        "fields": {
+            "question": "<div>Name two types of non-competitive markets.</div>",
+            "opt_1": "<div>Monopoly and monopsony.</div>",
+            "opt_2": "<div>Perfect competition and monopolistic competition.</div>",
+            "opt_3": "<div>Oligopoly and duopoly.</div>",
+            "opt_4": "<div>Stock exchange and auction market.</div>",
+            "opt_5": "<div>Retail and wholesale markets.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 21,
+        "fields": {
+            "question": "<div>Name the method of planting used for the crop shown in the diagram.</div>",
+            "opt_1": "<div>Row planting.</div>",
+            "opt_2": "<div>Broadcasting.</div>",
+            "opt_3": "<div>Dibbling.</div>",
+            "opt_4": "<div>Transplanting.</div>",
+            "opt_5": "<div>Hydroponic placement.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 22,
+        "fields": {
+            "question": "<div>State two advantages of the planting method used for the crop.</div>",
+            "opt_1": "<div>Facilitates weeding and efficient fertilizer application.</div>",
+            "opt_2": "<div>Increases seed wastage and makes weeding difficult.</div>",
+            "opt_3": "<div>Encourages random growth patterns.</div>",
+            "opt_4": "<div>Reduces accessibility of the crop.</div>",
+            "opt_5": "<div>Requires more seeds without increasing yield.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 23,
+        "fields": {
+            "question": "<div>State two factors that determine the depth of planting.</div>",
+            "opt_1": "<div>Seed size and soil moisture content.</div>",
+            "opt_2": "<div>Farmer’s height and shoe size.</div>",
+            "opt_3": "<div>Day of the week and weather forecast.</div>",
+            "opt_4": "<div>Type of tractor used.</div>",
+            "opt_5": "<div>Shape of the seed storage container.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 24,
+        "fields": {
+            "question": "<div>Identify the feature represented in the soil study diagram.</div>",
+            "opt_1": "<div>Soil profile.</div>",
+            "opt_2": "<div>Water table.</div>",
+            "opt_3": "<div>Compost heap.</div>",
+            "opt_4": "<div>Fertility chart.</div>",
+            "opt_5": "<div>Crop calendar.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 25,
+        "fields": {
+            "question": "<div>Name the parts of the diagram labeled A, B, and C.</div>",
+            "opt_1": "<div>Topsoil, subsoil, and parent material.</div>",
+            "opt_2": "<div>Clay, sand, and silt.</div>",
+            "opt_3": "<div>Fertilizer layer, mulch, and humus.</div>",
+            "opt_4": "<div>Grass layer, compost layer, and rock layer.</div>",
+            "opt_5": "<div>Water, air, and organic matter.</div>",
+            "correct_opt": 1
+        }
+    },
+    {
+        "model": "QuizQuestions",
+        "pk": 26,
+        "fields": {
+            "question": "<div>State two ways in which knowledge of the soil profile benefits a farmer.</div>",
+            "opt_1": "<div>Helps in crop selection and informs soil management practices.</div>",
+            "opt_2": "<div>Allows predicting market prices.</div>",
+            "opt_3": "<div>Determines the best fertilizer packaging.</div>",
+            "opt_4": "<div>Identifies which animals to graze.</div>",
+            "opt_5": "<div>Helps choose the right tractor color.</div>",
+            "correct_opt": 1
+        }
+    }
+]

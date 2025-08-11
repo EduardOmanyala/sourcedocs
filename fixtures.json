@@ -1,0 +1,266 @@
+[
+  {
+    "model": "questions.Question",
+    "pk": 1,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Without using a calculator, evaluate:</div>\n<div>\n<table style=\"text-align:center; display:inline-table;\">\n<tr>\n<td>-2(5 + 3) - 9 &divide; 3 + 5</td>\n</tr>\n<tr>\n<td><hr style=\"border: 0.5px solid black; margin: 0;\"></td>\n</tr>\n<tr>\n<td>-3 × -5 + -2 × 4</td>\n</tr>\n</table>\n</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 1
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 2,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Kutu withdrew some money from a bank. He spent 3/8 of the money to pay for Mutua's school fees and 2/5 to pay for Tatu's school fees. If he remained with Ksh 12 330, calculate the amount of money he paid for Tatu's school fees.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(4 marks)</div>",
+      "question_num": 2
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 3,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A straight line l passes through the point (3, -2) and is perpendicular to a line whose equation is 2y-4x=1. Find the equation of $l$ in the form y=mx+c, where m and c are constants.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 3
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 4,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A bus left a petrol station at 9:20 a.m. and travelled at an average speed of 75 km/h to a town N. At 9:40 a.m. a taxi, travelling at an average speed of 95 km/h, left the same petrol station and followed the route of the bus. Determine the distance, from the petrol station, covered by the taxi at the time it caught up with the bus.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 4
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 5,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The sum of three consecutive odd integers is greater than 219. Determine the first three such integers.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 5
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 6,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A Kenyan company received US Dollars 100 000. The money was converted into Kenya shillings in a bank which buys and sells foreign currencies as follows:</div>\n<table style=\"width: 100%; border-collapse: collapse; margin-bottom: 10px;\">\n<thead>\n<tr>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\"></th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">Buying (in Kenya shillings)</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">Selling (in Kenya shillings)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">1 US Dollar</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">77.24</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">77.44</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">1 Sterling Pound</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">121.93</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">122.27</td>\n</tr>\n</tbody>\n</table>\n<div style=\"margin-bottom: 5px;\">(a) Calculate the amount of money, in Kenya shillings, the company received. (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) The company exchanged the Kenya shillings calculated in (a) above, into sterling pounds to buy a car from Britain. Calculate the cost of the car to the nearest sterling pound. (2 marks)</div>",
+      "question_num": 6
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 7,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">In the figure below, OPQR is a trapezium in which PQ is parallel to OR and M is the mid-point of QR. $OP=p$, $OR=r$ and $PQ=\\frac{1}{3}OR$. Find OM in terms of p and r.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 7
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 8,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Without using mathematical tables or a calculator, evaluate:</div>\n<div style=\"font-family: 'Times New Roman', serif; font-size: 1.1em; margin-bottom: 10px;\">$$27^{\\frac{2}{3}}\\times(\\frac{81}{16})^{-\\frac{1}{4}}$$</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 8
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 9,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The figure below is a net of a cube with some dots on two faces. Given that the number of dots on pairs of opposite faces add up to 7, fill in appropriate dots in each of the empty faces.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(2 marks)</div>",
+      "question_num": 9
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 10,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Using a ruler and a pair of compasses only, construct a rhombus QRST in which angle $TQR=60^{\\circ}$ and $QS=10$ cm.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 10
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 11,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A fruit vendor bought 1948 oranges on a Thursday and sold 750 of them on the same day. On Friday, he sold 240 more oranges than on Thursday. On Saturday he bought 560 more oranges. Later that day, he sold all the oranges he had at a price of Ksh 8 each. Calculate the amount of money the vendor obtained from the sales of Saturday.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(4 marks)</div>",
+      "question_num": 11
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 12,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Simplify the expression:</div>\n<div style=\"font-family: 'Times New Roman', serif; font-size: 1.1em; margin-bottom: 10px;\">$$\\frac{x^{2}+x-4xy-4y}{(x+1)(4y^{2}-xy)}$$</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 12
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 13,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">Given that $3\\theta$ is an acute angle and $sin~3\\theta=Cos~2\\theta^{\\circ}$, find the value of $\\theta$.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 13
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 14,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A cylindrical solid whose radius and height are equal has a surface area of 154 cm². Calculate its diameter, correct to 2 decimal places. (Take $\\pi=3.142$)</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 14
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 15,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The figure below shows two sectors in which CD and EF are arcs of concentric circles, centre O. Angle $COD=\\frac{2}{3}$ radians and $CE=DF=5$ cm. If the perimeter of the shape CDFE is 24 cm, calculate the length of OC.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 15
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 16,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The histogram shown below represents the distribution of heights of seedlings of a certain plant. The shaded area in the histogram represents 20 seedlings. Calculate the percentage number of seedlings with heights of at least 23 cm but less than 27 cm.</div>\n<div style=\"font-size: 0.9em; color: #555;text-align: right;\">(3 marks)</div>",
+      "question_num": 16
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 17,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A saleswoman is paid a commission of 2% on goods sold worth over Ksh 100 000. She is also paid a monthly salary of Ksh 12 000. In a certain month, she sold 360 handbags at Ksh 500 each.</div>\n<div style=\"margin-bottom: 5px;\">(a) Calculate the saleswoman's earnings that month. (3 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) The following month, the saleswoman's monthly salary was increased by 10%. Her total earnings that month were Ksh 17 600. Calculate the number of handbags sold that month. (5 marks)</div>",
+      "question_num": 17
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 18,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A closed wooden box with internal measurements 1.5 metres long, 0.8 metres wide and 0.4 metres high was constructed. The wood used in constructing the box was 1.0 cm thick and had a density of 0.6 g/cm³.</div>\n<div style=\"margin-bottom: 5px;\">(a) Determine the:</div>\n<div style=\"margin-bottom: 5px;\">(i) volume, in $cm^{3}$ of the wood used in constructing the box; (4 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) mass of the box, in kilograms, correct to 1 decimal place. (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) Identical cylindrical tins of diameter 10 cm, height 20 cm with a mass of 120 g each were packed in the box. Calculate the:</div>\n<div style=\"margin-bottom: 5px;\">(i) maximum number of tins that were packed; (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) total mass of the box with the tins. (2 marks)</div>",
+      "question_num": 18
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 19,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">(a) Find $A^{-1}$, the inverse of matrix $A=(\\begin{matrix}5&6\\\\ 7&9\\end{matrix}).$ (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) Okello bought 5 Physics books and 6 Mathematics books for a total of Ksh 2 440. Ali bought 7 Physics books and 9 Mathematics books for a total of Ksh 3 560.</div>\n<div style=\"margin-bottom: 5px;\">(i) Form a matrix equation to represent the above information. (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(ii) Use matrix method to find the price of a Physics book and that of a Mathematics book. (3 marks)</div>\n<div style=\"margin-bottom: 5px;\">(c) A school bought 36 Physics books and 50 Mathematics books. A discount of 5% was allowed on each Physics book whereas a discount of 8% was allowed on each Mathematics book. Calculate the percentage discount on the cost of all the books bought. (4 marks)</div>",
+      "question_num": 19
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 20,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The boundaries PQ, QR, RS and SP of a ranch are straight lines such that: Q is 16 km on a bearing of $040^{\\circ}$ from P; R is directly south of Q and east of P; and S is 12 km on a bearing of $120^{\\circ}$ from R.</div>\n<div style=\"margin-bottom: 5px;\">(a) Using a scale of 1cm to represent 2 km, show the above information in a scale drawing. (3 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) From the scale drawing determine:</div>\n<div style=\"margin-bottom: 5px;\">(i) the distance in kilometres, of P from S; (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) the bearing of P from S. (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(c) Calculate the area of the ranch PQRS in square kilometres. (3 marks)</div>",
+      "question_num": 20
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 21,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">(a) Motorbike A travels at 10 km/h faster than motorbike B whose speed is $x~km/h$. Motorbike A takes $1\\frac{1}{2}$ hours less than motorbike B to cover a 180 km journey. Write an expression in terms of x for the time taken to cover the 180 km journey by:</div>\n<div style=\"margin-bottom: 5px;\">(i) motorbike A; (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(ii) motorbike B. (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(b) Use the expressions in (a) above to determine the speed, in $km/h$, of motorbike A. (6 marks)</div>\n<div style=\"margin-bottom: 5px;\">(c) For a journey of 48 km, motorbike B starts 10 minutes ahead of motorbike A. Calculate, in minutes, the difference in the time of their arrival at the destination. (2 marks)</div>",
+      "question_num": 21
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 22,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">In the figure below, ABCD is a square. Points P, Q, R and S are the midpoints of AB, BC, CD and DA respectively.</div>\n<div style=\"margin-bottom: 5px;\">(a) Describe fully:</div>\n<div style=\"margin-bottom: 5px;\">(i) a reflection that maps triangle QCE onto triangle SDE; (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(ii) an enlargement that maps triangle QCE onto triangle SAE; (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(iii) a rotation that maps triangle QCE onto triangle SED. (3 marks)</div>\n<div style=\"margin-bottom: 5px;\">(b) The triangle ERC is reflected on the line BD. The image of ERC under the reflection is rotated clockwise through an angle of 90° about P. Determine the images of R and C:</div>\n<div style=\"margin-bottom: 5px;\">(i) under the reflection; (2 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) after the two successive transformations. (2 marks)</div>",
+      "question_num": 22
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 23,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">The frequency distribution table below represents the number of kilograms of meat sold in a butchery.</div>\n<table style=\"width: 100%; border-collapse: collapse; margin-bottom: 10px;\">\n<thead>\n<tr>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">Mass in Kg</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">1-5</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">6-10</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">11-15</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">16-20</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">21-25</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">26-30</th>\n<th style=\"border: 1px solid #ccc; padding: 5px; text-align: left;\">31-35</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">Frequency</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">2</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">3</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">6</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">8</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">3</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">2</td>\n<td style=\"border: 1px solid #ccc; padding: 5px;\">1</td>\n</tr>\n</tbody>\n</table>\n<div style=\"margin-bottom: 5px;\">(a) State the modal frequency. (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(b) Calculate the mean mass. (5 marks)</div>\n<div style=\"margin-bottom: 5px;\">(c) Calculate the median mass. (4 marks)</div>",
+      "question_num": 23
+    }
+  },
+  {
+    "model": "questions.Question",
+    "pk": 24,
+    "fields": {
+      "year": 2010,
+      "subject": "Mathematics",
+      "type": "kcse",
+      "text": "<div style=\"margin-bottom: 5px;\">A rectangular box open at the top has a square base. The internal side of the base is x cm long and the total internal surface area of the box is $432~cm^{2}$.</div>\n<div style=\"margin-bottom: 5px;\">(a) Express in terms of x:</div>\n<div style=\"margin-bottom: 5px;\">(i) the internal height h, of the box; (3 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) the internal volume V, of the box. (1 mark)</div>\n<div style=\"margin-bottom: 5px;\">(b) Find:</div>\n<div style=\"margin-bottom: 5px;\">(i) the value of x for which the volume V is maximum; (4 marks)</div>\n<div style=\"margin-bottom: 5px;\">(ii) the maximum internal volume of the box. (2 marks)</div>",
+      "question_num": 24
+    }
+  }
+]
